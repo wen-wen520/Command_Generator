@@ -160,9 +160,6 @@
     </Compile>
     <Compile Include="Core\Services\TargetServices.cs" />
     <Compile Include="UI\Utils\ToastNotificationHelper.cs" />
-    <Compile Include="test.xaml.cs">
-      <DependentUpon>test.xaml</DependentUpon>
-    </Compile>
     <Compile Include="UI\Pages\SettingsPage.xaml.cs">
       <DependentUpon>SettingsPage.xaml</DependentUpon>
     </Compile>
